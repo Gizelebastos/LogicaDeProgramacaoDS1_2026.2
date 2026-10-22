@@ -9,3 +9,11 @@ que imprima a mensagem:
 """
 
 # TODO: Desenvolva o procedimento abaixo:
+def emetir_alerta_fatura(nome, valor, data_vencimento):
+    print (f"Prezado(a) {nome}, sua fatura da Cagece no valor de R$ {valor} vence no dia {data_vencimento}")
+    
+nome = str (input("Digite o nome do cliente: "))
+valor = float (input("Digite o valor da fatura: "))
+data_vencimento = int (input("Digite a data de vencimento: "))
+
+emetir_alerta_fatura (nome, valor, data_vencimento)

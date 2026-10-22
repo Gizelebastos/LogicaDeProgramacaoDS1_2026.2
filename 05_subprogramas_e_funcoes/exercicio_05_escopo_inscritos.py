@@ -9,3 +9,9 @@ para atualizar a variável. Demonstre o valor de total_inscritos antes e depois 
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+total_inscritos = 0
+def inscrever_aluno(quantidade):
+    global total_inscritos
+    print (f"O total de inscritos antes era de {total_inscritos} e agora é de {quantidade}")
+quantidade = int (input("Digite a quantidade de inscritos"))
+inscrever_aluno (quantidade)
