@@ -12,3 +12,6 @@ SUA MISSÃO:
 """
 
 # TODO: Desenvolva as funções modulares abaixo:
+def calcular_preco_final (preco_base,taxa_desc, taxa_imp):
+    preco_final = preco_base + taxa_desc + taxa_imp
+    return preco_final
