@@ -9,3 +9,9 @@ exibindo uma mensagem explicativa sobre imutabilidade.
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+cidades = ("Tiangua", "São Benedito")
+nova = (input("Digite uma nova cidade: "))
+try:
+    cidades [1] = nova #type:ignore
+except TypeError as erro:
+    print (f"Não foi possivel digitar uma nova cidade, pois a tupla é imutavel! Erro; {erro}")

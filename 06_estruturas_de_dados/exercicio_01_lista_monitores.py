@@ -10,3 +10,8 @@ ENUNCIADO:
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+monitor = ["Ryan Mesquita Damasceno"]
+monitor.append(input("Digite um nome monitor: "))
+monitor.append(input("Digite um segundo nome monitor: "))
+monitor[0]= ""
+print ("Lista final é igual a ", monitor)
